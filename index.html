@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: wheat;
+        }
+
+        header {
+            background: #1a34;
+            color: #123456;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 10px;
+            justify-content: center;
+        }
+
+        nav li {
+            margin: 0 15px;
+        }
+
+nav a {
+            color: #1c2;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .card {
+            flex: 1 1 300px;
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid #1a1a34;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #1a1a34;
+            color: white;
+            font-family: cursive;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media(max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav li {
+                margin: 10px 0;
+            }
+
+            .card {
+                flex: 1 1 100%;
+                max-width: 100%;
+            }
+}
+
+        @media (min-width: 601px) and (max-width: 1024px) {
+            .card {
+                flex: 1 1 45%;
+                max-width: 45%;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .card {
+                flex: 1 1 30%;
+                max-width: 30%;
+            }
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form button {
+            background-color: #1a1a34;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Uday Kumar</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="container">
+            <div class="card">
+                <h2>About Me</h2>
+                <p>Hello! I am Uday , an engineering student studying 3rd year CSE in Srinivasa Ramanujan
+                    Institute of Technology </p>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <div class="card">
+                <h2>Project 1</h2>
+                <p>A portfolio website built with HTML, CSS, and responsive design techniques.</p>
+            </div>
+            <div class="card">
+                <h2>Project 2</h2>
+                <p>DESC</p>
+            </div>
+            <div class="card">
+                <h2>Project 3</h2>
+                <p>DESC</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-form">
+<h2>Contact</h2>
+            <p>Email: <span>234g1a05g9@srit.ac.in</span></p>
+            <p>Contact Number: <span>+91 9381962925</span></p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; Srinivasa Ramanujan Institute of Technology
+    </footer>
+</body>
+
+</html>
